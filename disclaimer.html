@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer - Magic Moose</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #1a103d;
+            --primary-purple: #7b3fa9;
+            --primary-magenta: #c53d7e;
+            --primary-lavender: #d9c5f4;
+            --accent-gold: #e9c46a;
+            --accent-teal: #2a9d8f;
+        }
+        
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--primary-lavender);
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 15% 25%, rgba(123, 63, 169, 0.1) 0%, transparent 25%),
+                radial-gradient(circle at 85% 75%, rgba(197, 61, 126, 0.1) 0%, transparent 25%);
+        }
+        
+        .disclaimer {
+            background-color: var(--primary-magenta);
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-size: 14px;
+            border-bottom: 1px solid var(--accent-gold);
+        }
+        
+        .navbar {
+            background-color: rgba(26, 16, 61, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 28px;
+            color: var(--primary-lavender);
+        }
+        
+        .navbar-brand img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        
+        .nav-link {
+            color: var(--primary-lavender) !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--accent-teal) !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary-purple), var(--primary-magenta));
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(123, 63, 169, 0.4);
+            color: white;
+        }
+        
+        .content-section {
+            padding: 80px 0;
+            background-color: rgba(26, 16, 61, 0.7);
+        }
+        
+        .page-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            color: var(--accent-gold);
+            text-align: center;
+        }
+        
+        .disclaimer-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(233, 196, 106, 0.2);
+        }
+        
+        .disclaimer-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(233, 196, 106, 0.2);
+            border-color: rgba(233, 196, 106, 0.5);
+        }
+        
+        .disclaimer-card h3 {
+            color: var(--accent-gold);
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--primary-purple);
+            padding-bottom: 10px;
+        }
+        
+        .disclaimer-card ul {
+            padding-left: 20px;
+        }
+        
+        .disclaimer-card li {
+            margin-bottom: 10px;
+        }
+        
+        .warning-box {
+            background: rgba(197, 61, 126, 0.2);
+            border-left: 5px solid var(--primary-magenta);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        .warning-box h4 {
+            color: var(--accent-gold);
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 15px;
+        }
+
+         .responsible-entertainment {
+            background: rgba(26, 16, 61, 0.9);
+            padding: 50px 0;
+            text-align: center;
+        }
+        
+        .responsible-entertainment h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--accent-gold);
+        }
+        
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .responsible-logos .logo-item {
+            width: 100px;
+            height: 60px;
+            background: var(--primary-lavender);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .responsible-logos .logo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(233, 196, 106, 0.3);
+        }
+        
+        footer {
+            background: var(--primary-dark);
+            padding: 60px 0 30px;
+            border-top: 1px solid rgba(233, 196, 106, 0.2);
+        }
+        
+        .footer-links h6 {
+            color: var(--accent-gold);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: var(--primary-lavender);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-teal);
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(233, 196, 106, 0.1);
+            color: var(--primary-lavender);
+            font-size: 14px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2.2rem;
+            }
+            
+            .disclaimer-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Age Disclaimer -->
+    <div class="disclaimer">
+        <div class="container">
+            <p>18+ ONLY. Magic Moose provides entertainment experiences only — no real-money gambling or real-world prizes are offered.</p>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%237b3fa9'/><path d='M30,30 Q40,10 50,30 T70,30' stroke='%23e9c46a' stroke-width='4' fill='none'/><circle cx='40' cy='40' r='5' fill='%231a103d'/><circle cx='60' cy='40' r='5' fill='%231a103d'/><path d='M45,60 Q50,70 55,60' stroke='%23e9c46a' stroke-width='3' fill='none'/><path d='M30,20 L20,10 M70,20 L80,10' stroke='%23e9c46a' stroke-width='3' fill='none'/></svg>" alt="Magic Moose Logo">
+                MagicMoose.site
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="play.html">Experiences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="disclaimer.html">Disclaimer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="terms.html">Terms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="privacy.html">Privacy</a>
+                    </li>
+                </ul>
+                <a href="play.html" class="btn btn-primary ms-lg-3">Start Exploring</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Content Section -->
+    <section class="content-section">
+        <div class="container">
+            <h1 class="page-title">Website Disclaimer</h1>
+            
+            <div class="warning-box">
+                <h4><i class="fas fa-exclamation-triangle me-2"></i>Important Notice</h4>
+                <p class="mb-0">MagicMoose.site is an entertainment platform only. No real money gambling or prizes are offered on this website. All experiences are for entertainment purposes only.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Age Restriction</h3>
+                <p>MagicMoose.site is strictly intended for adults aged 18 years or older. By accessing this website, you confirm that you are at least 18 years of age. We do not knowingly collect any personal information from individuals under 18 years of age.</p>
+                <p>If you are under the age of 18, you must exit this website immediately. We reserve the right to request proof of age at any stage to verify that individuals under the age of 18 are not using the service.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Entertainment Purpose Only</h3>
+                <p>MagicMoose.site provides social entertainment experiences only. Our platform does not offer:</p>
+                <ul>
+                    <li>Real money gambling of any kind</li>
+                    <li>Opportunities to win real money or prizes</li>
+                    <li>Financial transactions involving real currency</li>
+                    <li>Any form of real-world financial gain</li>
+                </ul>
+                <p>All digital experiences on our platform are purely for entertainment purposes and hold no monetary value.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>No Financial Risk</h3>
+                <p>Since MagicMoose.site does not involve real money gambling, users do not risk losing money through our platform. Our entertainment experiences are designed solely for enjoyment and do not constitute gambling activities as defined by various gaming authorities worldwide.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Responsible Entertainment</h3>
+                <p>While our platform does not involve real money, we encourage responsible engagement with digital entertainment:</p>
+                <ul>
+                    <li>Set time limits for your entertainment sessions</li>
+                    <li>Balance digital entertainment with other activities</li>
+                    <li>Never view our experiences as a potential source of income</li>
+                    <li>Be aware of the time you spend on entertainment platforms</li>
+                </ul>
+                <p>If you feel that your use of digital entertainment is becoming problematic, we encourage you to seek help from professional organizations that specialize in responsible entertainment practices.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Jurisdictional Restrictions</h3>
+                <p>Access to MagicMoose.site may be restricted in certain jurisdictions where social entertainment platforms are regulated differently. It is your responsibility to ensure that your use of our website complies with applicable laws in your location.</p>
+                <p>We do not make any representations that the content on MagicMoose.site is appropriate or available for use in all locations. If you access our website from jurisdictions where such content may be restricted, you do so at your own initiative and are responsible for compliance with local laws.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Content Accuracy</h3>
+                <p>While we strive to keep the information on MagicMoose.site up to date and correct, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Limitation of Liability</h3>
+                <p>In no event will MagicMoose.site or its operators be liable for any loss or damage including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from the use of this website.</p>
+                <p>Through this website, you may be able to link to other websites which are not under the control of MagicMoose.site. We have no control over the nature, content, and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Changes to Disclaimer</h3>
+                <p>We may update this disclaimer from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. The updated version will be indicated by an updated "Last Updated" date and the updated version will be effective as soon as it is accessible.</p>
+                <p>We encourage you to review this disclaimer periodically to stay informed about our information practices.</p>
+            </div>
+            
+            <div class="disclaimer-card">
+                <h3>Contact Information</h3>
+                <p>If you have any questions about this disclaimer, please contact us at:</p>
+                <p><strong>Email:</strong> <a href="mailto:support@magicmoose.site" class="text-light">support@magicmoose.site</a></p>
+            </div>
+            
+            <div class="text-center mt-5">
+                <p class="mb-4">Last Updated: January 1, 2025</p>
+                <a href="index.html" class="btn btn-primary me-3"><i class="fas fa-home me-2"></i>Return to Home</a>
+                <a href="play.html" class="btn btn-primary"><i class="fas fa-play-circle me-2"></i>Explore Experiences</a>
+            </div>
+        </div>
+    </section>
+
+     <!-- Responsible Entertainment -->
+    <section class="responsible-entertainment">
+        <div class="container">
+            <h5>Responsible Entertainment</h5>
+            <div class="responsible-logos">
+                <div class="logo-item">
+                    <i class="fas fa-user-shield fa-2x" style="color: #7b3fa9;"></i>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-clock fa-2x" style="color: #7b3fa9;"></i>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-heart fa-2x" style="color: #7b3fa9;"></i>
+                </div>
+            </div>
+            <p class="mt-4">We promote responsible entertainment and encourage our users to take breaks and enjoy our experiences in moderation.</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="navbar-brand">MagicMoose.site</h4>
+                    <p class="mt-3">A digital entertainment platform designed for magical adventures and pure enjoyment.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Navigation</h6>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="play.html">Experiences</a></li>
+                            <li><a href="index.html#about">About</a></li>
+                            <li><a href="index.html#features">Features</a></li>
+                            <li><a href="index.html#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Legal</h6>
+                        <ul>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="disclaimer.html">Disclaimer</a></li>
+                            <li><a href="mailto:support@magicmoose.site">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Contact & Support</h6>
+                        <p>Email: <a href="mailto:support@magicmoose.site">support@magicmoose.site</a></p>
+                        <div class="social-icons mt-3">
+                            <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright text-center">
+                <p>For adults 18+ only. MagicMoose.site provides entertainment experiences only — no real-money gambling or real-world prizes are offered.</p>
+                <p>© 2025 MagicMoose.site. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.backgroundColor = 'rgba(26, 16, 61, 0.98)';
+                navbar.style.padding = '10px 0';
+            } else {
+                navbar.style.backgroundColor = 'rgba(26, 16, 61, 0.95)';
+                navbar.style.padding = '15px 0';
+            }
+        });
+    </script>
+</body>
+</html>
